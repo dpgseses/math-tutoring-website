@@ -17,8 +17,6 @@ The original painting is embedded from flower-duck.png. wardrobe.js contains the
 ## Python
 Run python3 build.py in this directory to regenerate the standalone page. Python 3.9+ with UTF-8 and the standard library is sufficient. The Python generator builds three pools per topic. app.js handles interaction, marking and scheduling on the device. Run node test.cjs with Node 20+ to exercise the generated script with an in-memory DOM stub. This does not test visual layout, audio, pointer handling or external services.
 
-Optional: python3 serve.py serves the generated page on http://127.0.0.1:8765/ only.
-
 ## Learning
 Choose Grade 4 or 5 and check topics. Progressive promotes after three unassisted first tries, holds after a second-try success and steps down after a miss. Some topics have limited variations. Placement estimates a starting level using one item per selected skill. First-try accuracy includes hints, but mastery requires at least six first-try successes, 80% accuracy and independent successes across two sessions. Review due skills in My progress. A missed item clears after three unassisted successes in its topic. Test mode saves explanations for results. The dashboard retains the most recent 3000 question logs and 150 mistakes.
 
